@@ -1,0 +1,42 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+:root {
+  --blue: #060CE9;
+  --blue-dark: #0308a8;
+  --gold: #f2c14e;
+  --gold-deep: #c8962e;
+  --ink: #0a0a0a;
+  --clue-shadow: 2px 2px 0 #000, -1px -1px 0 #000;
+}
+
+body {
+  background: var(--blue);
+  color: white;
+  font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
